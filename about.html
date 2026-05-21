@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Про нас - Мій шлях у Front-end</title>
+
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: sans-serif;
+        }
+
+        header, footer {
+            background-color:#0B3549;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+        }
+        ul li {
+            list-style: none;
+        }
+        a {
+            text-decoration: none;
+        }
+        nav {
+            background-color:#0B3549; 
+            border-bottom: 4px solid #5C8497;
+            min-height: 54px;
+        }
+        nav li {
+            float: left; 
+            width: 100px;
+        }
+        nav a {
+            display: block;
+            line-height: 4em; 
+            color:#D1DCE5;
+            font-weight: bold;
+            text-align: center;
+        }
+        nav li a:hover {
+            color:white;
+            background-color:#5C8497;
+        }
+        nav:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .container {
+            border: grey solid;
+            background-color:#36657C;
+            display: flex;
+            flex: 1;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px;
+        }
+
+        .about-content {
+            background-color: #ffffff;
+            width: 80%;
+            padding: 40px;
+            border-radius: 8px;
+           
+        }
+
+        .about-content h2 {
+            color: #0B3549;
+            border-bottom: 2px solid #5C8497;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .about-content p {
+            text-align: justify; 
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+    
+        <h1>Про нас</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="form.html">Контакти</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <div class="about-content">
+            <h2>Хто я та чим займаюся</h2>
+            
+            <p>Я учениця 10-А класу, яка захоплюється сучасними технологіями та веб-дизайном. Моє знайомство зі світом Front-end розробки почалося нещодавно, але воно швидко переросло у справжнє хобі, яке надихає мене на щоденні експерименти. Я вірю, що кожен рядок коду — це можливість створити щось корисне та естетично привабливе для користувачів з усього світу. Для мене важливо не просто написати працюючий скрипт, а зрозуміти, як зробити взаємодію людини з сайтом максимально простою та приємною.
+
+На даному етапі я фокусуюся на вивченні семантичної розмітки HTML та побудові гнучких макетів за допомогою CSS Flexbox. Цей проєкт є результатом моїх перших практичних кроків, де я вчуся структурувати інформацію, працювати з професійними кольоровими палітрами та створювати зручну навігацію. Я приділяю особливу увагу чистоті коду, оскільки вважаю, що якісний фундамент — це запорука успіху будь-якого цифрового продукту. Кожна вирішена помилка в консолі або виправлений баг у верстці додають мені впевненості та натхнення рухатися далі, не зупиняючись на досягнутому.</p>
+
+            <div style="margin-top: 30px; text-align: center;">
+    <a href="index.html" style="background-color: #0B3549; color: white; padding: 12px 25px; border-radius: 5px; font-weight: bold; display: inline-block;">
+        Повернутися на головну
+    </a>
+</div> 
+        </div>
+    </div>
+
+    <footer>
+        <p> 2026 | Створено ученицею 10-А класу Хомін Ангеліною</p>
+    </footer>
+
+</body>
+</html>
